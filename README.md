@@ -5,6 +5,9 @@
 </p>
 
 <p align="center">
+  <a href="https://yzkkelven.github.io" target="_blank">
+    <img src="https://img.shields.io/badge/🌐_Portf%C3%B3lio-Acesse_aqui-5eead4?style=for-the-badge&logoColor=white" alt="Portfólio"/>
+  </a>
   <a href="mailto:johnkelves2031@gmail.com">
     <img src="https://img.shields.io/badge/Email-johnkelves2031@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
