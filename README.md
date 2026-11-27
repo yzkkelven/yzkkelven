@@ -1,65 +1,28 @@
-<h1 align="center">John Kelves Araújo</h1>
+# John Kelves Araújo
 
-<p align="center">
-  <b>Desenvolvedor Back-end</b> · Java · Banco de Dados · TI
-</p>
+Sou Assistente de TI na área hospitalar em São Paulo, estudo Análise e Desenvolvimento de Sistemas e fundei a [TWY](https://github.com/TWY-TECH).
 
-<p align="center">
-  <a href="https://yzkkelven.github.io" target="_blank">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-yzkkelven.github.io-5eead4?style=for-the-badge&logoColor=white" alt="Portfólio"/>
-  </a>
-  <a href="https://www.linkedin.com/in/john-kelves-araujo-56bbb8228" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:johnkelves2031@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+## No hospital
 
----
+Além do suporte do dia a dia, desenvolvo os painéis que os setores usam para acompanhar o trabalho em tempo real: centro cirúrgico, copa, higienização, leitos, farmácia e outros. Eles leem o banco do sistema hospitalar só para leitura e ficam abertos nas TVs dos setores. Por cima deles fiz uma Central com login por pessoa, perfis e HTTPS, que reúne todos os painéis num endereço só. Para colocar uma versão nova no ar, montei um instalador que volta para a versão anterior se algo der errado. Também faço testes de segurança nesses sistemas antes de publicar.
 
-### Sobre mim
+## TWY
 
-Construo a **lógica por trás dos sistemas**. Tenho mais afinidade com o **back-end** —
-escrevendo a lógica em **Java**, modelando **banco de dados** e desenvolvendo **APIs REST**.
-Venho de uma base em **TI e suporte técnico**, e busco minha primeira oportunidade na área.
+Na [TWY](https://github.com/TWY-TECH) estou construindo o Replay, que leva o último minuto do jogo para o celular do jogador. A vitrine do produto está em [replay-showcase](https://github.com/TWY-TECH/replay-showcase).
 
-- Foco principal: **Java**, **Spring Boot** e **banco de dados (MySQL)**
-- Base em **suporte técnico**, **sistemas operacionais** e **infraestrutura**
-- Também trabalho com **HTML, CSS e JavaScript** no front-end
-- Em busca de uma vaga como **Assistente de TI / Desenvolvedor Júnior**
+## Projetos
 
----
+- [paineis-hospitalares](https://github.com/yzkkelven/paineis-hospitalares): a Central e os painéis do hospital, numa versão pública com dados e consultas fictícios. Java, Spring Boot e Oracle.
+- [replay-showcase](https://github.com/TWY-TECH/replay-showcase): apresentação do Replay, da TWY.
+- [SOSUrbanix](https://github.com/yzkkelven/SOSUrbanix): projeto da faculdade para registrar e acompanhar ocorrências urbanas. Java, Spring Boot e MySQL.
+- [jlc-connect-showcase](https://github.com/yzkkelven/jlc-connect-showcase): app feito para uma empresa cliente, com ponto, holerite e rotina de obra. O código é privado; aqui ficam a descrição e as telas.
 
-### Tecnologias
+## Com o que trabalho
 
-**Back-end & Dados**
+Java e Spring Boot no back-end. JavaScript e TypeScript, React e React Native no front e no celular, Node.js e Python. Bancos Oracle, PostgreSQL e MySQL. Linux e Docker nos servidores.
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+## Contato
 
-**Front-end & Ferramentas**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-
----
-
-### Projeto em destaque
-
-🔹 **[SOSUrbanix](https://github.com/yzkkelven/SOSUrbanix)** — Sistema *Smart City* full-stack
-para monitoramento de ocorrências urbanas. Back-end em **Java / Spring Boot** com **MySQL**
-(modelagem, views, procedures e functions) e API REST.
-
----
-
-### Estatísticas
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yzkkelven&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yzkkelven&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br&langs_count=6" alt="Linguagens" height="160"/>
-</p>
+- E-mail: johnkelves2031@gmail.com
+- LinkedIn: https://www.linkedin.com/in/john-undefined-8322b8422
+- Portfólio: https://yzkkelven.github.io
