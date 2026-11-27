@@ -1,6 +1,6 @@
 # John Kelves Araújo
 
-Sou Assistente de TI na área hospitalar em São Paulo, estudo Análise e Desenvolvimento de Sistemas e fundei a [TWY](https://github.com/TWY-TECH).
+Sou Assistente de TI na área hospitalar em São Paulo, estudo Análise e Desenvolvimento de Sistemas e fundador da a [TWY](https://github.com/TWY-TECH).
 
 ## No hospital
 
