@@ -6,9 +6,9 @@ Estudo Análise e Desenvolvimento de Sistemas, sou fundador da [TWY](https://git
 
 Meu cargo é Assistente de TI, mas hoje o trabalho é sobretudo com sistemas: desenvolvo e mantenho os que os setores usam no dia a dia. Faço suporte só de vez em quando, quando o movimento está pesado ou não há mais ninguém disponível.
 
-Os sistemas rodam na TV, no computador e no celular e atendem centro cirúrgico, leitos, farmácia, fisioterapia, nutrição e copa, higienização, exames, etiquetas e outros setores. Conheço o sistema de gestão hospitalar MV (Soul MV) e trabalho com o banco Oracle dele, sempre em leitura. Por cima dos sistemas fica uma Central com login por pessoa, perfis, HTTPS, TVs pareadas e auditoria. Para publicar uma versão nova, montei um instalador que volta sozinho para a anterior se algo falhar, e rodo testes de segurança antes de colocar no ar.
+Os sistemas rodam na TV, no computador e no celular e atendem centro cirúrgico, leitos, farmácia, fisioterapia, nutrição e copa, higienização, exames, etiquetas e outros setores. Conheço o sistema de gestão hospitalar MV (Soul MV) e trabalho com o banco Oracle. Por cima dos sistemas fica uma Central com login por pessoa, perfis, HTTPS, TVs pareadas e auditoria. Para publicar uma versão nova, montei um instalador que volta sozinho para a anterior se algo falhar, e rodo testes de segurança antes de colocar no ar.
 
-Estou desenvolvendo também a Heda, uma assistente de IA dentro do sistema de estoque da farmácia. Ela responde perguntas sobre o estoque com texto, gráficos e tabelas, e recusa perguntas clínicas.
+Estou desenvolvendo também a Heda, uma assistente de IA dentro do sistema do hospital, com objetivo de trazer inovação e agilidade ao sistema.
 
 ## TWY
 
